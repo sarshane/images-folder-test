@@ -1,0 +1,19 @@
+# UnturnedImagesGenerator — exported workshop ID ranges (all mods).
+# Paste the sections into your plugin config. Replace <YOUR_CDN_BASE> with your host.
+
+ItemOverrides:
+  # mod 3723455643
+  - Id: "26000-26002"
+    Repository: "<YOUR_CDN_BASE>/Items/Workshop/3723455643/{ItemId}.png"
+  # mod 3705185199
+  - Id: "30001-30003;30005-30033"
+    Repository: "<YOUR_CDN_BASE>/Items/Workshop/3705185199/{ItemId}.png"
+  # mod 3730747191
+  - Id: "28951"
+    Repository: "<YOUR_CDN_BASE>/Items/Workshop/3730747191/{ItemId}.png"
+
+VehicleOverrides:
+  # mod 3730747191
+  - Id: "28951-28957"
+    Repository: "<YOUR_CDN_BASE>/Vehicles/Workshop/3730747191/{VehicleId}.png"
+
